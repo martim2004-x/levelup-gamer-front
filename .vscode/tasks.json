@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Cobertura: generar y abrir en localhost",
+      "type": "npm",
+      "script": "coverage:open",
+      "problemMatcher": []
+    },
+    {
+      "label": "Tests: ejecutar una vez",
+      "type": "npm",
+      "script": "test",
+      "problemMatcher": []
+    }
+  ]
+}
